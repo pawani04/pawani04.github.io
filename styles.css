@@ -91,6 +91,7 @@ body {
     height: 45px;
     border-radius: 50%;
     object-fit: cover;
+    object-position: center 20%;
 }
 .nav-name {
     font-size: 17px;
